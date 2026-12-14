@@ -3,12 +3,12 @@ project:
   output-dir: docs
 
 website:
-  title: "assignmentB4-Andre-Ocampo"
+  title: "Andres Ocampo"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - text: About me
 
 format:
   html:

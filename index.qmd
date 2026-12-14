@@ -1,11 +1,32 @@
 ---
-title: "assignmentB4-Andre-Ocampo"
+title: "Andres Ocampo"
+subtitle: "Physicist | MSc Candidate in Medical Physics, UBC"
+about:
+  template: jolla
+  image: images/avatar.png
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/andres-david-ocampo-suarez-794311166/
+    - icon: github
+      text: GitHub
+      href: https://github.com/andresocampo29
+    - icon: envelope
+      text: Email
+      href: mailto:andresocampo1228@gmail.com
 ---
 
-This is a Quarto website.
+## About me
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a physicist specializing in medical physics, currently in the second year of my MSc in Medical Physics at the University of British Columbia. My research focuses on quantitative nuclear medicine imaging and image-based dosimetry. I have experience in image quantification with voxel-based phantoms and simulation tools like SIMIND, Python for image reconstruction, and quality control of imaging and radiotherapy equipment.
 
-```{r}
-1 + 1
-```
+::: callout-note
+## Currently
+
+MSc Candidate in the Department of Physics & Astronomy at UBC, working on **Partial Volume Correction for Quantitative Image-based Dosimetry**.
+:::
+
+## Contact
+
+- **Location:** Vancouver, Canada
+- **Email:** [andresocampo1228\@gmail.com](mailto:andresocampo1228@gmail.com)
