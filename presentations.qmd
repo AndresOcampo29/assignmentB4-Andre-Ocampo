@@ -1,0 +1,10 @@
+---
+title: "Presentations"
+subtitle: "Talks and posters at conferences"
+listing:
+  contents: presentations
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories]
+---

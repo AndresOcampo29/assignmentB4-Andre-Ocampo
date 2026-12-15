@@ -4,17 +4,33 @@ project:
 
 website:
   title: "Andres Ocampo"
+  favicon: images/favicon.png
   navbar:
+    search: true
     left:
       - href: index.qmd
         text: Home
       - text: About me
-
+        menu:
+          - href: cv.qmd
+            text: CV
+          - href: research.qmd
+            text: Research
+      - href: presentations.qmd
+        text: Presentations
+    right:
+      - href: https://www.linkedin.com/in/andres-david-ocampo-suarez-794311166/
+        text: " "
+        icon: linkedin
+      - href: https://github.com/andresocampo29
+        text: " "
+        icon: github
+      - href: mailto:andresocampo1228@gmail.com
+        text: " "
+        icon: envelope
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
     toc: true
 

@@ -1,0 +1,84 @@
+---
+title: "Curriculum Vitae"
+subtitle: "Education, experience and achievements"
+date-modified: last-modified
+---
+
+```{r}
+#| echo: false
+#| message: false
+library(tidyverse)
+library(knitr)
+```
+
+## Education
+
+```{r}
+#| echo: false
+education <- tribble(
+  ~Degree,                           ~Institution,                     ~Years,           ~Notes,
+  "MSc in Medical Physics (2nd year)", "University of British Columbia", "2025 - present", "Department of Physics & Astronomy",
+  "Degree in Physics",               "Universidad del Valle",          "2017 - 2023",    "Honor roll in the 1st and 8th semesters"
+)
+
+kable(education, align = "llcl")
+```
+
+## Research Experience
+
+### Graduate Student (MSc Candidate) · 2025 - present
+
+**Department of Physics & Astronomy, UBC**
+
+Project: *Partial Volume Correction for Quantitative Image-based Dosimetry*. See more on the [Research](research.qmd) page.
+
+## Work Experience
+
+### Teaching Assistant · September 2025 - present
+
+**Department of Physics & Astronomy, UBC**
+
+### Trainee Student in Medical Physics · April 2023 - May 2024
+
+**Fundación Valle del Lili**, Cali, Colombia, a university hospital that specializes in caring for the highly complex health needs of patients.
+
+- Executed quality control on equipment such as linear accelerators, gamma cameras, X-ray machines, CT scanners and MRI systems to ensure accuracy, precision and patient safety.
+- Collaborated with multidisciplinary teams to develop and implement QA protocols and troubleshoot equipment issues.
+- Managed the receiving of radiopharmaceuticals and handled the disposal of radioactive waste in compliance with safety standards.
+- Used voxel-based phantoms such as the XCAT phantom and ran simulations in SIMIND to investigate image quantification methods.
+
+## Achievements
+
+```{r}
+#| echo: false
+achievements <- tribble(
+  ~Year,  ~Event,                                    ~Recognition,
+  "2026", "EANM'26 Annual Congress, Vienna, Austria",  "Top Rated Oral Presentation",
+  "2026", "UBC Radiology Research Day, BC Cancer",   "Oral Presentation",
+  "2026", "SNMMI Annual Meeting, Los Angeles, USA",  "Poster Presentation",
+  "2024", "EANM'24 Annual Congress, Hamburg, Germany", "Top Rated Oral Presentation",
+)
+
+kable(achievements, align = "cll")
+```
+
+## Skills
+
+- Voxel-based phantoms (XCAT)
+- SPECT-CT simulations (SIMIND)
+- Python for image reconstruction
+- Machine learning protocols
+- R for data analysis (tidyverse, Shiny, Quarto)
+
+## Languages
+
+```{r}
+#| echo: false
+languages <- tribble(
+  ~Language, ~Level,
+  "Spanish", "Native",
+  "English", "C1"
+)
+
+kable(languages, align = "lc")
+```

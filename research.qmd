@@ -1,0 +1,31 @@
+---
+title: "Research"
+subtitle: "Partial Volume Correction for Quantitative Image-based Dosimetry"
+date-modified: last-modified
+---
+
+## Position
+
+**Graduate Student (MSc Candidate), 2025 – present**
+Department of Physics & Astronomy, University of British Columbia
+
+## Project
+
+In nuclear medicine imaging such as SPECT, the limited spatial resolution of the scanner blurs the activity in small structures. This is called the *partial volume effect*, and it makes the measured activity in small objects (like tumours or small organs) lower than the real one.
+
+My project studies **partial volume correction** methods to recover the true activity in the images, so that the absorbed dose calculated from them (image-based dosimetry) is more accurate.
+
+::: {.callout-tip}
+## Why it matters
+More accurate activity measurements lead to better dose estimates in radiopharmaceutical therapy, which can help personalize treatment for each patient.
+:::
+
+## Background and tools
+
+- Voxel-based phantoms such as XCAT
+- Monte Carlo SPECT simulations with SIMIND
+- Python for image reconstruction and analysis
+
+## Presentations
+
+I have presented my work at international and local meetings. See the [Presentations](presentations.qmd) page.

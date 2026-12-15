@@ -1,17 +1,87 @@
 [
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Graduate Student (MSc Candidate), 2025 – present Department of Physics & Astronomy, University of British Columbia"
+  },
+  {
+    "objectID": "research.html#position",
+    "href": "research.html#position",
+    "title": "Research",
+    "section": "",
+    "text": "Graduate Student (MSc Candidate), 2025 – present Department of Physics & Astronomy, University of British Columbia"
+  },
+  {
+    "objectID": "research.html#project",
+    "href": "research.html#project",
+    "title": "Research",
+    "section": "Project",
+    "text": "Project\nIn nuclear medicine imaging such as SPECT, the limited spatial resolution of the scanner blurs the activity in small structures. This is called the partial volume effect, and it makes the measured activity in small objects (like tumours or small organs) lower than the real one.\nMy project studies partial volume correction methods to recover the true activity in the images, so that the absorbed dose calculated from them (image-based dosimetry) is more accurate.\n\n\n\n\n\n\nTipWhy it matters\n\n\n\nMore accurate activity measurements lead to better dose estimates in radiopharmaceutical therapy, which can help personalize treatment for each patient."
+  },
+  {
+    "objectID": "research.html#background-and-tools",
+    "href": "research.html#background-and-tools",
+    "title": "Research",
+    "section": "Background and tools",
+    "text": "Background and tools\n\nVoxel-based phantoms such as XCAT\nMonte Carlo SPECT simulations with SIMIND\nPython for image reconstruction and analysis"
+  },
+  {
+    "objectID": "research.html#presentations",
+    "href": "research.html#presentations",
+    "title": "Research",
+    "section": "Presentations",
+    "text": "Presentations\nI have presented my work at international and local meetings. See the Presentations page."
+  },
+  {
+    "objectID": "presentations/snmmi-2026/index.html",
+    "href": "presentations/snmmi-2026/index.html",
+    "title": "SNMMI 2026: Poster Presentation",
+    "section": "",
+    "text": "Meeting: SNMMI 2026 Annual Meeting\nPlace: Los Angeles Convention Center, California, USA\nDates: May 30 - June 2, 2026\nType: Poster presentation"
+  },
+  {
+    "objectID": "presentations/snmmi-2026/index.html#event",
+    "href": "presentations/snmmi-2026/index.html#event",
+    "title": "SNMMI 2026: Poster Presentation",
+    "section": "",
+    "text": "Meeting: SNMMI 2026 Annual Meeting\nPlace: Los Angeles Convention Center, California, USA\nDates: May 30 - June 2, 2026\nType: Poster presentation"
+  },
+  {
+    "objectID": "presentations/snmmi-2026/index.html#poster",
+    "href": "presentations/snmmi-2026/index.html#poster",
+    "title": "SNMMI 2026: Poster Presentation",
+    "section": "Poster",
+    "text": "Poster\nTitle: Personalized Recovery Coefficients for SPECT: Correcting Partial Volume with Patient Anatomy and Uptake Context.\nAbstract: Partial volume effects are a major source of error in SPECT quantification for radiopharmaceutical therapy dosimetry. Standard recovery coefficients ignore anatomical location, depth and surrounding activity. We present a Monte Carlo framework that combines patient CT anatomy with the measured SPECT activity to estimate personalized recovery coefficients. In a virtual anthropomorphic phantom, identical lesions at different anatomical sites had recovery coefficients that differed by up to 62%, and deeper lesions showed lower recovery. Recovery coefficients for organs at risk agreed with literature values. This approach supports personalized partial volume correction, especially for deep-seated lesions and heterogeneous backgrounds."
+  },
+  {
+    "objectID": "presentations/eanm-2026/index.html",
+    "href": "presentations/eanm-2026/index.html",
+    "title": "EANM’26: Top Rated Oral Presentation",
+    "section": "",
+    "text": "Congress: EANM’26, 39th Annual Congress of the European Association of Nuclear Medicine\nPlace: Austria Center Vienna, Austria\nDates: October 17 - 21, 2026\nType: Oral presentation, Top Rated"
+  },
+  {
+    "objectID": "presentations/eanm-2026/index.html#event",
+    "href": "presentations/eanm-2026/index.html#event",
+    "title": "EANM’26: Top Rated Oral Presentation",
+    "section": "",
+    "text": "Congress: EANM’26, 39th Annual Congress of the European Association of Nuclear Medicine\nPlace: Austria Center Vienna, Austria\nDates: October 17 - 21, 2026\nType: Oral presentation, Top Rated"
+  },
+  {
+    "objectID": "presentations/eanm-2026/index.html#talk",
+    "href": "presentations/eanm-2026/index.html#talk",
+    "title": "EANM’26: Top Rated Oral Presentation",
+    "section": "Talk",
+    "text": "Talk\nTitle: Patient-Specific Recovery Coefficients for SPECT: Using Patient Anatomy and Uptake Context to Correct Partial Volume Effect.\nAbstract: Conventional recovery coefficients come from idealized spherical phantoms and depend only on size, so they miss patient-specific spill-in and spill-out effects. We developed a patient-specific recovery coefficient (PSRC) framework. It segments the CT with TotalSegmentator, builds an activity map from the measured SPECT uptake, simulates it with SIMIND and reconstructs it with PyTomography. In a 3D-printed kidney phantom, PSRC agreed with the measured cortex recovery coefficient within 5%. In six 177Lu-HTK03170 patients, renal pelvis recovery coefficients were above 1, which shows spill-in from the cortex that size-only models cannot capture."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Andres Ocampo",
     "section": "",
     "text": "I am a physicist specializing in medical physics, currently in the second year of my MSc in Medical Physics at the University of British Columbia. My research focuses on quantitative nuclear medicine imaging and image-based dosimetry. I have experience in image quantification with voxel-based phantoms and simulation tools like SIMIND, Python for image reconstruction, and quality control of imaging and radiotherapy equipment.\n\n\n\n\n\n\nNoteCurrently\n\n\n\nMSc Candidate in the Department of Physics & Astronomy at UBC, working on Partial Volume Correction for Quantitative Image-based Dosimetry."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
   },
   {
     "objectID": "index.html#about-me",
@@ -26,5 +96,103 @@
     "title": "Andres Ocampo",
     "section": "Contact",
     "text": "Contact\n\nLocation: Vancouver, Canada\nEmail: andresocampo1228@gmail.com"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Degree\nInstitution\nYears\nNotes\n\n\n\n\nMSc in Medical Physics (2nd year)\nUniversity of British Columbia\n2025 - present\nDepartment of Physics & Astronomy\n\n\nDegree in Physics\nUniversidad del Valle\n2017 - 2023\nHonor roll in the 1st and 8th semesters"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Degree\nInstitution\nYears\nNotes\n\n\n\n\nMSc in Medical Physics (2nd year)\nUniversity of British Columbia\n2025 - present\nDepartment of Physics & Astronomy\n\n\nDegree in Physics\nUniversidad del Valle\n2017 - 2023\nHonor roll in the 1st and 8th semesters"
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "Curriculum Vitae",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nGraduate Student (MSc Candidate) · 2025 - present\nDepartment of Physics & Astronomy, UBC\nProject: Partial Volume Correction for Quantitative Image-based Dosimetry. See more on the Research page."
+  },
+  {
+    "objectID": "cv.html#work-experience",
+    "href": "cv.html#work-experience",
+    "title": "Curriculum Vitae",
+    "section": "Work Experience",
+    "text": "Work Experience\n\nTeaching Assistant · September 2025 - present\nDepartment of Physics & Astronomy, UBC\n\n\nTrainee Student in Medical Physics · April 2023 - May 2024\nFundación Valle del Lili, Cali, Colombia, a university hospital that specializes in caring for the highly complex health needs of patients.\n\nExecuted quality control on equipment such as linear accelerators, gamma cameras, X-ray machines, CT scanners and MRI systems to ensure accuracy, precision and patient safety.\nCollaborated with multidisciplinary teams to develop and implement QA protocols and troubleshoot equipment issues.\nManaged the receiving of radiopharmaceuticals and handled the disposal of radioactive waste in compliance with safety standards.\nUsed voxel-based phantoms such as the XCAT phantom and ran simulations in SIMIND to investigate image quantification methods."
+  },
+  {
+    "objectID": "cv.html#achievements",
+    "href": "cv.html#achievements",
+    "title": "Curriculum Vitae",
+    "section": "Achievements",
+    "text": "Achievements\n\n\n\n\n\n\n\n\n\n\nYear\nEvent\nRecognition\n\n\n\n\n2026\nEANM’26 Annual Congress, Vienna, Austria\nTop Rated Oral Presentation\n\n\n2026\nUBC Radiology Research Day, BC Cancer\nOral Presentation\n\n\n2026\nSNMMI Annual Meeting, Los Angeles, USA\nPoster Presentation\n\n\n2024\nEANM’24 Annual Congress, Hamburg, Germany\nTop Rated Oral Presentation"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\n\nVoxel-based phantoms (XCAT)\nSPECT-CT simulations (SIMIND)\nPython for image reconstruction\nMachine learning protocols\nR for data analysis (tidyverse, Shiny, Quarto)"
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "Curriculum Vitae",
+    "section": "Languages",
+    "text": "Languages\n\n\n\n\n\nLanguage\nLevel\n\n\n\n\nSpanish\nNative\n\n\nEnglish\nC1"
+  },
+  {
+    "objectID": "presentations/eanm-2024/index.html",
+    "href": "presentations/eanm-2024/index.html",
+    "title": "EANM’24: Top Rated Oral Presentation",
+    "section": "",
+    "text": "Congress: EANM’24, 37th Annual Congress of the European Association of Nuclear Medicine\nPlace: Congress Center Hamburg, Germany\nDates: October 19 - 23, 2024\nType: Oral presentation, Top Rated"
+  },
+  {
+    "objectID": "presentations/eanm-2024/index.html#event",
+    "href": "presentations/eanm-2024/index.html#event",
+    "title": "EANM’24: Top Rated Oral Presentation",
+    "section": "",
+    "text": "Congress: EANM’24, 37th Annual Congress of the European Association of Nuclear Medicine\nPlace: Congress Center Hamburg, Germany\nDates: October 19 - 23, 2024\nType: Oral presentation, Top Rated"
+  },
+  {
+    "objectID": "presentations/eanm-2024/index.html#talk",
+    "href": "presentations/eanm-2024/index.html#talk",
+    "title": "EANM’24: Top Rated Oral Presentation",
+    "section": "Talk",
+    "text": "Talk\nTitle: Lesion-Dependent Recovery Coefficient Predictions Using Machine Learning Protocols\nAbstract: Quantifying lesion activity in SPECT is challenging because the limited spatial resolution leads to underestimated activity, especially for small lesions and low signal-to-background ratios. We simulated Lu-177 Jaszczak phantoms with twelve spheres (9.5–47.7 mm) in SIMIND across a wide range of signal-to-background ratios and reconstructed them with PyTomography. We then trained six machine learning models to predict lesion-specific recovery coefficients from lesion size, activity and background concentration. Nonparametric models performed best, with Decision Tree reaching a mean absolute percentage error of 0.04, showing they can support accurate lesion quantification and dosimetry."
+  },
+  {
+    "objectID": "presentations/radiology-research-day/index.html",
+    "href": "presentations/radiology-research-day/index.html",
+    "title": "UBC Radiology Research Day: Oral Presentation",
+    "section": "",
+    "text": "Event: UBC Radiology Research Day\nPlace: BC Cancer, Vancouver, Canada\nType: Oral presentation"
+  },
+  {
+    "objectID": "presentations/radiology-research-day/index.html#event",
+    "href": "presentations/radiology-research-day/index.html#event",
+    "title": "UBC Radiology Research Day: Oral Presentation",
+    "section": "",
+    "text": "Event: UBC Radiology Research Day\nPlace: BC Cancer, Vancouver, Canada\nType: Oral presentation"
+  },
+  {
+    "objectID": "presentations/radiology-research-day/index.html#talk",
+    "href": "presentations/radiology-research-day/index.html#talk",
+    "title": "UBC Radiology Research Day: Oral Presentation",
+    "section": "Talk",
+    "text": "Talk\nTitle: Patient-Specific Recovery Coefficients for SPECT: Using Patient Anatomy and Uptake Context to Correct Partial Volume Effect.\nAbstract: Conventional recovery coefficients come from idealized spherical phantoms and depend only on size, so they miss patient-specific spill-in and spill-out effects. We developed a patient-specific recovery coefficient (PSRC) framework. It segments the CT with TotalSegmentator, builds an activity map from the measured SPECT uptake, simulates it with SIMIND and reconstructs it with PyTomography. In a 3D-printed kidney phantom, PSRC agreed with the measured cortex recovery coefficient within 5%. In six 177Lu-HTK03170 patients, renal pelvis recovery coefficients were above 1, which shows spill-in from the cortex that size-only models cannot capture."
+  },
+  {
+    "objectID": "presentations.html",
+    "href": "presentations.html",
+    "title": "Presentations",
+    "section": "",
+    "text": "EANM’26: Top Rated Oral Presentation\n\n\n\nOral presentation\n\nAward\n\n\n\n\n39th Annual Congress of the European Association of Nuclear Medicine, Vienna, Austria.\n\n\n\n\n\n\nOct 17, 2026\n\n\n\n\n\n\n\nUBC Radiology Research Day: Oral Presentation\n\n\n\nOral presentation\n\n\n\n\nUBC Department of Radiology Research Day, BC Cancer, Vancouver.\n\n\n\n\n\n\nJun 17, 2026\n\n\n\n\n\n\n\nSNMMI 2026: Poster Presentation\n\n\n\nPoster\n\n\n\n\nSociety of Nuclear Medicine and Molecular Imaging Annual Meeting, Los Angeles, USA.\n\n\n\n\n\n\nMay 30, 2026\n\n\n\n\n\n\n\nEANM’24: Top Rated Oral Presentation\n\n\n\nOral presentation\n\nAward\n\n\n\n\n37th Annual Congress of the European Association of Nuclear Medicine, Hamburg, Germany.\n\n\n\n\n\n\nOct 19, 2024\n\n\n\n\n\nNo matching items"
   }
 ]

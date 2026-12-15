@@ -1,0 +1,18 @@
+---
+title: "UBC Radiology Research Day: Oral Presentation"
+description: "UBC Department of Radiology Research Day, BC Cancer, Vancouver."
+date: "2026-06-17"
+categories: [Oral presentation]
+---
+
+## Event
+
+- **Event:** UBC Radiology Research Day
+- **Place:** BC Cancer, Vancouver, Canada
+- **Type:** Oral presentation
+
+## Talk
+
+**Title:** *Patient-Specific Recovery Coefficients for SPECT: Using Patient Anatomy and Uptake Context to Correct Partial Volume Effect.*
+
+**Abstract:** Conventional recovery coefficients come from idealized spherical phantoms and depend only on size, so they miss patient-specific spill-in and spill-out effects. We developed a patient-specific recovery coefficient (PSRC) framework. It segments the CT with TotalSegmentator, builds an activity map from the measured SPECT uptake, simulates it with SIMIND and reconstructs it with PyTomography. In a 3D-printed kidney phantom, PSRC agreed with the measured cortex recovery coefficient within 5%. In six 177Lu-HTK03170 patients, renal pelvis recovery coefficients were above 1, which shows spill-in from the cortex that size-only models cannot capture.

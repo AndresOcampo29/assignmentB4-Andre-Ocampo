@@ -1,0 +1,19 @@
+---
+title: "EANM'24: Top Rated Oral Presentation"
+description: "37th Annual Congress of the European Association of Nuclear Medicine, Hamburg, Germany."
+date: "2024-10-19"
+categories: [Oral presentation, Award]
+---
+
+## Event
+
+- **Congress:** EANM'24, 37th Annual Congress of the European Association of Nuclear Medicine
+- **Place:** Congress Center Hamburg, Germany
+- **Dates:** October 19 - 23, 2024
+- **Type:** Oral presentation, *Top Rated*
+
+## Talk
+
+**Title:** *Lesion-Dependent Recovery Coefficient Predictions Using Machine Learning Protocols*
+
+**Abstract:** Quantifying lesion activity in SPECT is challenging because the limited spatial resolution leads to underestimated activity, especially for small lesions and low signal-to-background ratios. We simulated Lu-177 Jaszczak phantoms with twelve spheres (9.5–47.7 mm) in SIMIND across a wide range of signal-to-background ratios and reconstructed them with PyTomography. We then trained six machine learning models to predict lesion-specific recovery coefficients from lesion size, activity and background concentration. Nonparametric models performed best, with Decision Tree reaching a mean absolute percentage error of 0.04, showing they can support accurate lesion quantification and dosimetry.

@@ -1,0 +1,19 @@
+---
+title: "SNMMI 2026: Poster Presentation"
+description: "Society of Nuclear Medicine and Molecular Imaging Annual Meeting, Los Angeles, USA."
+date: "2026-05-30"
+categories: [Poster]
+---
+
+## Event
+
+- **Meeting:** SNMMI 2026 Annual Meeting
+- **Place:** Los Angeles Convention Center, California, USA
+- **Dates:** May 30 - June 2, 2026
+- **Type:** Poster presentation
+
+## Poster
+
+**Title:** *Personalized Recovery Coefficients for SPECT: Correcting Partial Volume with Patient Anatomy and Uptake Context.*
+
+**Abstract:** Partial volume effects are a major source of error in SPECT quantification for radiopharmaceutical therapy dosimetry. Standard recovery coefficients ignore anatomical location, depth and surrounding activity. We present a Monte Carlo framework that combines patient CT anatomy with the measured SPECT activity to estimate personalized recovery coefficients. In a virtual anthropomorphic phantom, identical lesions at different anatomical sites had recovery coefficients that differed by up to 62%, and deeper lesions showed lower recovery. Recovery coefficients for organs at risk agreed with literature values. This approach supports personalized partial volume correction, especially for deep-seated lesions and heterogeneous backgrounds.
